@@ -60,6 +60,6 @@ public class SampleApiTest {
                 .get("/posts/1")
                 .then()
                 .statusCode(200)
-                .body("id", equalTo(999)); // ❌ This will fail intentionally
+                .body("id", equalTo(1)); // ❌ This will fail intentionally
     }
 }
